@@ -11,9 +11,9 @@ app.use(cors());
 app.use(express.json());
 
 const FILES = [
-    { name: 'Software Engineering', path: '../Software Engineering.xlsx' },
-    { name: 'Information Technology', path: '../Information Technology.xlsx' },
-    { name: 'Cybersecurity', path: '../Cybersecurity.xlsx' }
+    { name: 'Software Engineering', path: './Software Engineering.xlsx' },
+    { name: 'Information Technology', path: './Information Technology.xlsx' },
+    { name: 'Cybersecurity', path: './Cybersecurity.xlsx' }
 ];
 
 let allStudents = [];
