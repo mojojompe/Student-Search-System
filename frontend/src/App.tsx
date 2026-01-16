@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
-import { Search, School, IdCard } from 'lucide-react';
+import { Search, School, IdCard, GraduationCap } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import './App.css';
 
@@ -121,6 +121,10 @@ function App() {
                                 <div className="info-item">
                                     <span className="label"><School size={16} style={{ display: 'inline', marginRight: '8px' }} />Department</span>
                                     <span className="value">{student.department}</span>
+                                </div>
+                                <div className="info-item">
+                                    <span className="label"><GraduationCap size={16} style={{ display: 'inline', marginRight: '8px' }} />Level</span>
+                                    <span className="value">300</span>
                                 </div>
                             </div>
                         </motion.div>
