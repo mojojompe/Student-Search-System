@@ -106,7 +106,8 @@ const loadData = () => {
                 return {
                     matric_number: String(matric).trim(),
                     full_name: fullName,
-                    department: fileDef.name
+                    department: fileDef.name,
+                    Level: "300"
                 };
             }).filter(s => s && s.matric_number);
 
