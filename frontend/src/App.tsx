@@ -59,7 +59,7 @@ function App() {
                     <input
                         type="text"
                         className="search-input"
-                        placeholder="Enter Student Matric Number"
+                        placeholder="Enter Matric Number"
                         value={query}
                         onChange={(e) => setQuery(e.target.value.toUpperCase())}
                         onKeyDown={handleKeyPress}
