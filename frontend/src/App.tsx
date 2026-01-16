@@ -24,7 +24,7 @@ function App() {
         setStudents([]);
 
         try {
-            const response = await axios.get<Student[]>(`http://localhost:3000/api/search?q=${query}`);
+            const response = await axios.get<Student[]>(`https://lcu-student-search-backend.vercel.app/api/search?q=${query}`);
             setStudents(response.data);
         } catch (err: any) {
             if (err.response && err.response.status === 404) {

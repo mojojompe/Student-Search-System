@@ -72,7 +72,7 @@ const loadData = () => {
 
             // Fallback for cases where headers might be slightly different or missing but standard layout
             if (matricIdx === -1) {
-                
+
                 headerRow.forEach((cell, idx) => {
                     if (String(cell).toUpperCase().includes('MATRIC')) matricIdx = idx;
                 });
@@ -163,5 +163,5 @@ app.get('/api/search', (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
+    console.log(`Server running on port ${PORT}`);
 });
